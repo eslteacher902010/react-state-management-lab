@@ -143,7 +143,7 @@ const App = () => {
       <h2>Strength: {totalStrength}</h2>
       <h2>Agility: {totalAgility}</h2>
 
-      <h2>Available Fighters</h2>
+      <h2>Available Fighters-利用可能な戦闘機</h2>
       <ul>
         {zombieFighters.map((fighter) => (
           <li key={fighter.id}>
@@ -157,7 +157,7 @@ const App = () => {
         ))}
       </ul>
 
-      <h2>Zombie Warriors in Your Possession</h2>
+      <h2>Zombie Warriors in Your Possession-あなたの所有するゾンビ戦士</h2>
       <ul>
         {team.map((member) => (
           <li key={member.id}>
